@@ -4,7 +4,7 @@
 /data            ext4   /dev/block/mmcblk0p27          flags=display="Data";wipeingui;backup=1
 /cache           ext4   /dev/block/mmcblk0p26
 /persist         ext4   /dev/block/mmcblk0p23          flags=display="Persist Data";wipeingui;backup=1
-/misc            emmc   /dev/block/mmcblk0p14          flags=display="Dualboot Mark";backup=1
+/misc            emmc   /dev/block/mmcblk0p7           flags=display="misc (BCB)";backup=1;flashimg
 /staging         emmc   /dev/block/mmcblk0p9
 /metadata        emmc   /dev/block/mmcblk0p14          flags=display="Encrypt Table";backup=1
 
