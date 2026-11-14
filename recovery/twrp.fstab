@@ -4,7 +4,7 @@
 /data            ext4   /dev/block/platform/sdhci-tegra.3/by-name/UDA          flags=encryptable=/dev/block/platform/sdhci-tegra.3/by-name/MDA
 /cache           ext4   /dev/block/platform/sdhci-tegra.3/by-name/CAC
 /persist         ext4   /dev/block/platform/sdhci-tegra.3/by-name/PST          flags=display="Persist Data";wipeingui;backup=1
-/misc            emmc   /dev/block/platform/sdhci-tegra.3/by-name/MDA          flags=display="Dualboot Mark";backup=1
+/misc            emmc   /dev/block/platform/sdhci-tegra.3/by-name/MSC          flags=display="misc (BCB)";backup=1;flashimg
 /staging         emmc   /dev/block/platform/sdhci-tegra.3/by-name/USP
 /metadata        emmc   /dev/block/platform/sdhci-tegra.3/by-name/MDA          flags=display="Encrypt Table";backup=1
 
