@@ -1,11 +1,9 @@
-/recovery        emmc   /dev/block/mmcblk0p21
-/boot            emmc   /dev/block/mmcblk0p19
-/system          ext4   /dev/block/mmcblk0p24
-/data            ext4   /dev/block/mmcblk0p27          flags=display="Data";wipeingui;backup=1
-/cache           ext4   /dev/block/mmcblk0p26
-/persist         ext4   /dev/block/mmcblk0p23          flags=display="Persist Data";wipeingui;backup=1
-/misc            emmc   /dev/block/mmcblk0p7           flags=display="misc (BCB)";backup=1;flashimg
-/staging         emmc   /dev/block/mmcblk0p9
-/metadata        emmc   /dev/block/mmcblk0p14          flags=display="Encrypt Table";backup=1
+/recovery        emmc   /dev/block/platform/sdhci-tegra.3/by-name/SOS
+/boot            emmc   /dev/block/platform/sdhci-tegra.3/by-name/LNX
+/system          ext4   /dev/block/platform/sdhci-tegra.3/by-name/APP
+/data            ext4   /dev/block/platform/sdhci-tegra.3/by-name/UDA          flags=display="Data";wipeingui;backup=1
+/cache           ext4   /dev/block/platform/sdhci-tegra.3/by-name/CAC
+/persist         ext4   /dev/block/platform/sdhci-tegra.3/by-name/PST          flags=display="Persist Data";wipeingui;backup=1
+/misc            emmc   /dev/block/platform/sdhci-tegra.3/by-name/MSC          flags=display="misc (BCB)";backup=1;flashimg
 
 /usbdrive        vfat   /dev/block/sda1         /dev/block/sda                  flags=display="USB Drive";storage;wipeingui;removable

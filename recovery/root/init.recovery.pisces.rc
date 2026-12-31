@@ -21,5 +21,6 @@ on boot
     start ffsenable
 
 service ffsenable /sbin/sh /sbin/ffsenable.sh
+    seclabel u:r:recovery:s0
     oneshot
     class main

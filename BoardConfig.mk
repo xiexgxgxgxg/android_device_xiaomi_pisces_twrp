@@ -54,7 +54,7 @@ RECOVERY_GRAPHICS_USE_LINELENGTH := true
 
 # TWRP
 TW_THEME := portrait_hdpi
-TW_DEVICE_VERSION := 1
+TW_DEVICE_VERSION := 2
 TW_CUSTOM_BATTERY_PATH := /sys/devices/platform/tegra11-i2c.0/i2c-0/0-0036/power_supply/max170xx_battery/
 TW_BRIGHTNESS_PATH := /sys/class/backlight/lm3533-backlight0/brightness
 TW_SECONDARY_BRIGHTNESS_PATH := /sys/class/backlight/lm3533-backlight1/brightness
@@ -78,3 +78,6 @@ TW_EXCLUDE_LPTOOLS := true
 TW_EXCLUDE_APEX := true
 # MTP: 3.4 kernel has f_mtp only, use the legacy implementation
 TW_MTP_LEGACY := true
+
+# The pisces recovery kernel supports SELinux policy versions up to 26.
+BOARD_RECOVERY_IMAGE_PREPARE = device/xiaomi/pisces/recovery/compile-policy26.sh $(TARGET_RECOVERY_ROOT_OUT) $(HOST_OUT_EXECUTABLES)

@@ -31,15 +31,16 @@ index aedb3f9..2e7997d 100755
  else
      include $(commands_TWRP_local_path)/mtp/legacy/Android.mk
 diff --git a/etc/init.rc b/etc/init.rc
-index a2bef2b..5f98858 100644
+index a2bef2b..97e6b7b 100644
 --- a/etc/init.rc
 +++ b/etc/init.rc
-@@ -107,19 +107,14 @@ service ueventd /sbin/ueventd
+@@ -107,19 +107,15 @@ service ueventd /sbin/ueventd
      critical
      seclabel u:r:ueventd:s0
  
 -service adbd /sbin/adbd --root_seclabel=u:r:su:s0 --device_banner=recovery
 +service adbd /sbin/adbd --device_banner=recovery
++    seclabel u:r:adbd:s0
      disabled
 +    stdio_to_kmsg
      socket adbd stream 660 system system
